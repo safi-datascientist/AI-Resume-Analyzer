@@ -2,7 +2,7 @@
 
 An AI-powered resume analysis platform that helps job seekers evaluate their resumes against job descriptions, identify skill gaps, and improve their chances of passing Applicant Tracking Systems (ATS).
 
-🚀 **Live Demo:** [ResumeIQ – AI Resume Analyzer](https://ai-resume-analyzer-28c86tn3a-acme-4a68.vercel.app/)
+🚀 **Live Demo:** [ResumeIQ – AI Resume Analyzer](https://ai-resume-analyzer-245bdmb7s-acme-4a68.vercel.app)
 
 ---
 
