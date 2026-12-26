@@ -1,0 +1,8 @@
+.venv
+.env
+__pycache__
+.mypy_cache
+.fastapicloud
+sample_fake_resume.pdf
+.env
+.main.streamlit_app.py
