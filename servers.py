@@ -4,6 +4,8 @@ from app import app
 
 mcp = FastMCP.from_fastapi(
     app=app,
-    name="CarPulse",
-    route_maps=[RouteMap(pattern=r"^/posters$", mcp_type=MCPType.EXCLUDE)],
+    name="AI Resume Analyzer",
 )
+
+if __name__ == "__main__":
+    mcp.run()
