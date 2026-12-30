@@ -6,3 +6,7 @@ __pycache__
 sample_fake_resume.pdf
 .env
 .main.streamlit_app.py
+
+.env
+.venv/
+__pycache__/

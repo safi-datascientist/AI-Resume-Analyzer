@@ -9,3 +9,5 @@ langchain
 langchain-core
 langchain-groq
 requests
+fastapi-mcp==0.4.0
+mcp<2
