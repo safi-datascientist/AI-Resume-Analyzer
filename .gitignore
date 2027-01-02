@@ -10,3 +10,11 @@ sample_fake_resume.pdf
 .env
 .venv/
 __pycache__/
+
+__pycache__/
+*.pyc
+*.bak
+*.pdf
+jd.txt
+debug.py
+apply_fixes.py
