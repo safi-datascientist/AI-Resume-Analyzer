@@ -1,4 +1,3 @@
-
 import streamlit as st
 import requests
 
@@ -255,19 +254,24 @@ if st.button(
                     if not isinstance(weighted_score, (int, float)):
                         weighted_score = 0
 
-                    st.metric(
-                        label,
-                        f"{weighted_score:.2f}/{maximum}"
-                    )
-
                     category_status = status.get(
                         key,
                         category_data.get("status", "assessed")
                     )
 
+                    st.metric(
+                        label,
+                        "N/A" if category_status == "not_assessed"
+                        else f"{weighted_score:.2f}/{maximum}"
+                    )
+
                     if category_status == "not_assessed":
 
-                        st.caption("Not assessed")
+                        st.caption(
+                            "No years stated in job description"
+                            if key == "experience"
+                            else "Not assessed"
+                        )
 
                     elif category_status == "not_specified":
 
@@ -336,6 +340,17 @@ if st.button(
                 else:
 
                     st.write("No missing skills!")
+
+            evidence = result.get("match_evidence")
+
+            if isinstance(evidence, dict) and evidence:
+
+                with st.expander("Why these were matched"):
+
+                    for requirement, quote in evidence.items():
+
+                        st.markdown(f"**{requirement}**")
+                        st.text(quote)
 
             # =================================
             # AI FEEDBACK
@@ -452,7 +467,7 @@ if st.button(
 
             st.error(
                 "Cannot connect to FastAPI. "
-                "Please check your internet connection."
+                "Make sure the FastAPI server is running."
             )
 
         except requests.exceptions.HTTPError as e:
